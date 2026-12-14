@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://naija-checker-hub.vercel.app/sitemap.xml
