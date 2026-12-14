@@ -34,4 +34,4 @@ Your one-stop hub to check and verify Nigerian results & IDs — fast, free, and
 - `robots.txt` — https://naija-checker-hub.vercel.app/robots.txt
 
 ---
-Made by a crazy anime-watching 15yr old in Lagos, Nigeria
+Made by a 🤪 crazy anime-watching 📺 15yr old in Lagos, Nigeria
