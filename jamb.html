@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAMB 2027 Checker - Registration, Result & CAPS Admission</title>
+<meta name="description" content="JAMB 2027 registration date, how to check JAMB result, CAPS admission, cut off mark.">
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}body{background:#f4f6f8;color:#222;line-height:1.6}
+header{background:#0a3a6b;color:#fff;padding:18px;text-align:center}.nav{background:#111;padding:10px;text-align:center}.nav a{color:#fff;text-decoration:none;margin:0 7px;font-weight:700;font-size:13px}
+.live{background:#fff3cd;padding:11px;text-align:center;font-size:13px}.container{max-width:750px;margin:0 auto;padding:15px}.card{background:#fff;border-radius:12px;padding:18px;margin:15px 0;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.btn{display:block;background:#0a3a6b;color:#fff;text-align:center;padding:14px;border-radius:10px;font-weight:800;text-decoration:none;margin:12px 0}.btn2{background:#0a7a42}.btn4{background:#25D366}
+input,select{width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;margin:6px 0}.result{display:none;padding:14px;border-radius:10px;margin-top:10px;font-weight:700}.ok{background:#d4edda}.no{background:#f8d7da}.step{background:#eef7f1;padding:12px;border-radius:8px;margin:8px 0}footer{text-align:center;padding:20px;color:#777;font-size:12px}</style></head>
+<body>
+<header><h1>📚 JAMB 2027 Checker</h1><p>Registration • Result • CAPS Admission</p></header>
+<div class="nav"><a href="index.html">🏠 HOME</a><a href="grant.html">💰 GRANT</a><a href="jamb.html">📚 JAMB</a><a href="waec.html">📝 WAEC</a><a href="nysc.html">🎓 NYSC</a><a href="nin.html">🪪 NIN</a></div>
+<div class="live">🔴 <b>LIVE:</b> JAMB 2027 registration expected Jan-Feb 2027. Get NIN ready now. Beware fake forms on WhatsApp.</div>
+<div class="container">
+<div class="card"><h2>✅ Are You Ready?</h2>
+<label>Do you have NIN?</label><select id="j1"><option value="">Select...</option><option value="yes">Yes</option><option value="no">No</option></select>
+<label>O'Level (WAEC/NECO)?</label><select id="j2"><option value="">Select...</option><option value="yes">Yes / Awaiting</option><option value="no">No</option></select>
+<label>Profile Code?</label><select id="j3"><option value="">Select...</option><option value="yes">Yes</option><option value="no">No</option></select>
+<button class="btn" onclick="checkJamb()">CHECK READINESS →</button><div id="jResult" class="result"></div></div>
+<div class="card"><h2>📝 How To Register</h2><div class="step">1. Get NIN at NIMC.</div><div class="step">2. Send NIN [11 digits] to 55019 / 66019 to get Profile Code.</div><div class="step">3. Buy e-PIN at bank / OPay / CBT centre.</div><div class="step">4. Go to CBT centre with Profile Code + e-PIN + O'Level.</div><div class="step">5. Collect slip. Keep it safe.</div></div>
+<div class="card"><h2>📊 How To Check Result</h2><div class="step">SMS: Send UTMERESULT to 55019 / 66019.</div><div class="step">Portal: efacility.jamb.gov.ng → Login → Check Result.</div><div class="step">CAPS: efacility → CAPS → Admission Status → ACCEPT if admitted.</div><a class="btn btn2" href="https://efacility.jamb.gov.ng" target="_blank">GO TO JAMB PORTAL →</a></div>
+<div class="card"><h2>❓ FAQ</h2><p><b>Price?</b> ~₦7,200 + charges. Confirm on jamb.gov.ng.</p><br><p><b>Cut off?</b> 140-150 for uni, 100-120 for poly, but top schools need 200+.</p><br><p><b>Awaiting result?</b> Yes, you can register.</p></div>
+<div class="card" style="text-align:center"><a class="btn btn4" href="https://wa.me/?text=JAMB%202027%20Checker%20here" target="_blank">SHARE ON WHATSAPP →</a><a class="btn" href="index.html">← BACK TO HOME</a></div>
+</div><footer>© 2026 Naija Checker Hub • Guide Only • Not official JAMB. Verify on jamb.gov.ng</footer>
+<script>function checkJamb(){let a=document.getElementById('j1').value,b=document.getElementById('j2').value,c=document.getElementById('j3').value,r=document.getElementById('jResult');if(!a||!b||!c){alert('Answer all');return;}r.style.display='block';if(a==='yes'&&b==='yes'&&c==='yes'){r.className='result ok';r.innerHTML='✅ YOU ARE READY! Buy e-PIN when registration opens.';}else if(a==='no'){r.className='result no';r.innerHTML='❌ Get NIN FIRST at NIMC.';}else if(c==='no'){r.className='result no';r.innerHTML='⚠️ Send NIN to 55019 to get Profile Code.';}else{r.className='result no';r.innerHTML='⚠️ You can use Awaiting Result if in SS3.';}}</script></body></html>

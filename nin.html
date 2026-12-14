@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIN Checker 2026 - How To Check NIN, Retrieve NIN, Link NIN To SIM & BVN Checker</title>
+<meta name="description" content="Check NIN status, retrieve lost NIN with USSD *346#, link NIN to MTN Glo Airtel 9mobile, check BVN, link BVN to OPay. Free guide for Nigerians.">
+<meta name="keywords" content="nin checker, how to check nin, retrieve nin, check nin number, link nin to sim, bvn checker, how to check bvn, nin bvn link, *346#">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6f8;color:#222;line-height:1.6}
+header{background:#1a1a6b;color:#fff;padding:18px 15px;text-align:center}
+header h1{font-size:23px} header p{font-size:13px;opacity:.9}
+.nav{background:#111;padding:10px;text-align:center}.nav a{color:#fff;text-decoration:none;margin:0 6px;font-weight:700;font-size:11px}
+.live{background:#fff3cd;border:1px solid #ffcc00;padding:12px;text-align:center;font-size:13px}
+.container{max-width:750px;margin:0 auto;padding:15px}
+.card{background:#fff;border-radius:12px;padding:18px;margin:15px 0;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card h2{font-size:19px;margin-bottom:10px;color:#1a1a6b}
+.btn{display:block;background:#1a1a6b;color:#fff;text-align:center;padding:14px;border-radius:10px;font-weight:800;text-decoration:none;margin:12px 0}
+.btn2{background:#0a7a42}.btn4{background:#25D366}.btn3{background:#d00}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;margin:6px 0}
+.result{display:none;padding:15px;border-radius:10px;margin-top:12px;font-weight:700}
+.ok{background:#d4edda;color:#155724}.no{background:#f8d7da;color:#721c24}
+.step{background:#eef7f1;padding:12px;border-radius:8px;margin:8px 0}
+.comment{background:#f8f9fa;padding:10px;border-radius:8px;margin:8px 0;font-size:14px}
+footer{text-align:center;padding:20px;color:#777;font-size:12px}
+</style>
+</head>
+<body>
+<header><h1>🪪 NIN / BVN Checker 2026</h1><p>Check NIN • Retrieve Lost NIN • Link NIN To SIM • Check BVN</p></header>
+<div class="nav"><a href="index.html">🏠 HOME</a><a href="grant.html">💰 GRANT</a><a href="jamb.html">📚 JAMB</a><a href="waec.html">📝 WAEC</a><a href="nysc.html">🎓 NYSC</a><a href="nin.html">🪪 NIN</a></div>
+<div class="live">🔴 <b>LIVE UPDATE - Dec 12, 2026:</b> NIMC says NIN is required for JAMB, NYSC, Grant, SIM registration. If you lost your NIN, dial *346# to retrieve it. Do NOT pay WhatsApp vendors for NIN — go to NIMC centre.</div>
+<div class="container">
+
+<div class="card"><h2>✅ STEP 1: Check If You Are Ready (NIN + BVN)</h2>
+<label>Do you have NIN? (11-digit number)</label><select id="q1"><option value="">Select...</option><option value="yes">Yes, I have NIN</option><option value="lost">I had it but lost it</option><option value="no">No, never did NIN</option></select>
+<label>Is your NIN linked to your SIM?</label><select id="q2"><option value="">Select...</option><option value="yes">Yes</option><option value="no">No / I don't know</option></select>
+<label>Do you have BVN? (11-digit bank number)</label><select id="q3"><option value="">Select...</option><option value="yes">Yes</option><option value="no">No</option></select>
+<button class="btn" onclick="checkNin()">CHECK MY NIN / BVN STATUS →</button><div id="nResult" class="result"></div>
+</div>
+
+<div class="card"><h2>📱 How To Retrieve Lost NIN — *346#</h2>
+<div class="step"><b>1. Dial *346#</b> from the phone number you used to register NIN.</div>
+<div class="step"><b>2. Select "NIN Retrieval"</b> — It costs ₦20 airtime.</div>
+<div class="step"><b>3. Your NIN will show on screen.</b> Write it down immediately.</div>
+<div class="step"><b>4. If it says "No NIN found":</b> You used a different SIM. Try your other SIM, or go to NIMC centre with your slip.</div>
+<p style="font-size:13px;color:#d00"><b>Warning:</b> *346# only works with the SIM you used for NIN registration. It will NOT work with a new SIM.</p>
+</div>
+
+<div class="card"><h2>🔗 How To Link NIN To SIM (MTN, Glo, Airtel, 9mobile)</h2>
+<div class="step"><b>MTN:</b> Dial <b>*785#</b> → Enter NIN → Confirm</div>
+<div class="step"><b>Glo:</b> Dial <b>*109#</b> → Enter NIN → Submit</div>
+<div class="step"><b>Airtel:</b> Dial <b>*121*1#</b> → Enter NIN → Confirm</div>
+<div class="step"><b>9mobile:</b> Dial <b>*200*8#</b> → Enter NIN → Submit</div>
+<div class="step"><b>Or Visit:</b> Go to NIMC app or network office with NIN slip + SIM.</div>
+</div>
+
+<div class="card"><h2>🏦 How To Check BVN</h2>
+<div class="step"><b>1. Dial *565*0#</b> from the number linked to your bank account. Cost ₦20.</div>
+<div class="step"><b>2. Your BVN will show.</b> Do NOT share it with strangers.</div>
+<div class="step"><b>3. Link BVN to OPay:</b> Open OPay → Profile → BVN → Enter BVN → Verify. This is required for Grant.</div>
+<div class="step"><b>4. No BVN?</b> Go to your bank with valid ID and do BVN enrollment. It's FREE.</div>
+</div>
+
+<div class="card"><h2>🛡️ NIN Scam Alert</h2>
+<p style="color:#d00;font-weight:700">If someone says "Pay ₦5k and I will do NIN for you on WhatsApp" — IT IS SCAM!</p>
+<p style="margin-top:8px">NIN can only be done at NIMC centre with your fingerprints. WhatsApp NIN is fake and will not work for JAMB, NYSC or Grant. Go to NIMC.</p>
+</div>
+
+<div class="card"><h2>❓ NIN / BVN FAQ — Google Loves This</h2>
+<p><b>How do I check my NIN number?</b><br>Dial *346# from your registered SIM, or check your NIN slip, or use NIMC app.</p><br>
+<p><b>Can I check NIN online?</b><br>Yes, via NIMC app (NIMC Mobile ID) or NIMC portal. You need your NIN to login.</p><br>
+<p><b>How do I know if my NIN is linked to SIM?</b><br>Dial your network code above. If it says "already linked", you are good. If not, link it.</p><br>
+<p><b>What is the difference between NIN and BVN?</b><br>NIN = National Identity Number (11 digits, from NIMC). BVN = Bank Verification Number (11 digits, from bank). You need BOTH for Grant, JAMB, NYSC.</p><br>
+<p><b>I lost my NIN slip, what do I do?</b><br>Dial *346# or go to NIMC with your birth certificate. They will reprint it.</p>
+</div>
+
+<div class="card"><h2>💬 Comments — Did You Retrieve Your NIN?</h2>
+<div id="commentList"></div>
+<input id="cName" placeholder="Your name e.g. Ibrahim - Abuja">
+<textarea id="cText" rows="2" placeholder="Did *346# work for you? What problem did you have?"></textarea>
+<button class="btn" onclick="postComment()">POST COMMENT</button>
+</div>
+
+<div class="card" style="text-align:center"><h2>Share To Help Someone</h2>
+<a class="btn btn4" href="https://wa.me/?text=NIN%20Checker%20-%20Retrieve%20lost%20NIN%20with%20*346%23%20and%20link%20NIN%20to%20SIM%20here" target="_blank">SHARE ON WHATSAPP →</a>
+<a class="btn" href="index.html">← BACK TO HOMEPAGE</a>
+<a class="btn btn2" href="jamb.html">GO TO JAMB CHECKER →</a>
+</div>
+</div>
+<footer>© 2026 Naija Checker Hub • Guide Only • Not official NIMC website. Always verify on nimc.gov.ng</footer>
+<script>
+function checkNin(){
+let a=document.getElementById('q1').value,b=document.getElementById('q2').value,c=document.getElementById('q3').value,r=document.getElementById('nResult');
+if(!a||!b||!c){alert('Answer all');return;} r.style.display='block';
+if(a==='yes'&&b==='yes'&&c==='yes'){r.className='result ok';r.innerHTML='✅ YOU ARE READY! You have NIN + SIM linked + BVN. You can now apply for Grant, JAMB, NYSC.';}
+else if(a==='lost'){r.className='result no';r.innerHTML='⚠️ Dial *346# from your old SIM to retrieve NIN. Cost ₦20. If it fails, go to NIMC centre.';}
+else if(a==='no'){r.className='result no';r.innerHTML='❌ Go to NIMC centre with birth certificate to do NIN. Without NIN, you cannot do JAMB, NYSC or Grant.';}
+else if(b==='no'){r.className='result no';r.innerHTML='⚠️ Link NIN to SIM: MTN *785#, Glo *109#, Airtel *121*1#, 9mobile *200*8#';}
+else{r.className='result no';r.innerHTML='⚠️ Go to your bank to do BVN. It is FREE. You need BVN for Grant + OPay.';}
+}
+let saved=JSON.parse(localStorage.getItem('nin-comments')||'[]');
+if(saved.length===0){saved=[{n:'Ibrahim • Abuja',t:'*346# worked for me, I got my NIN back in 2 mins.'}, {n:'Ada • Owerri',t:'My SIM was not linked, I used *785# for MTN and it worked.'}];}
+function render(){document.getElementById('commentList').innerHTML=saved.map(c=>`<div class="comment"><b>${c.n}</b><br>${c.t}</div>`).join('');} render();
+function postComment(){let n=document.getElementById('cName').value.trim()||'Anonymous',t=document.getElementById('cText').value.trim();if(!t){alert('Type comment');return;}saved.unshift({n:n,t:t});localStorage.setItem('nin-comments',JSON.stringify(saved));render();document.getElementById('cText').value='';}
+</script>
+</body>
+</html>
